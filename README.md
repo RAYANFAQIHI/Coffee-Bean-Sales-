@@ -1,11 +1,11 @@
 # Saudi Coffee Bean Sales – Data Analysis & Machine Learning ☕
 
 This repository contains an end-to-end data analysis and machine learning project on **Saudi coffee bean sales**.  
-The goal is to explore the dataset, extract business insights, build a simple prediction model, and visualize the results with an interactive **Power BI dashboard**.
+The goal is to explore the dataset, extract business insights, build a prediction model, and visualize the results with an interactive **Power BI dashboard**.
 
 ---
 
-## 📦 Dataset Overview
+##  Dataset Overview
 
 The dataset represents coffee bean sales across different cities in Saudi Arabia.
 
@@ -25,7 +25,7 @@ Main columns used:
 
 ---
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Clean and preprocess the raw sales data.
 - Detect and handle:
@@ -45,7 +45,7 @@ Main columns used:
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 **Programming & Analysis**
 
@@ -106,7 +106,7 @@ Evaluation metrics:
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```text
 .
